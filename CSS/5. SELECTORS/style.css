@@ -1,0 +1,32 @@
+/* UNIVERSAL SELECTOR  */
+
+* {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+ /* DECENDENT SELECTOR   */
+
+ .name p, h6{
+    color: aqua;
+ }
+
+ /* TAG SELECTOR  */
+
+ p {
+    color: red;
+ }
+
+ h1{
+    color: rgb(164, 105, 209);
+ }
+
+ /* GROUP SELECTORS  */
+
+ h2,h3{
+    color: greenyellow ;
+ }
+
+
+ div > p {
+    color: orangered;
+ }

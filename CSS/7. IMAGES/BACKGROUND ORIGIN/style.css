@@ -1,0 +1,9 @@
+.box {
+  background-origin: content-box;
+  background-origin: padding-box;
+  background-origin: border-box;
+}
+
+/* border-box → Border se start
+padding-box → Padding se start
+content-box → Sirf content ke area se

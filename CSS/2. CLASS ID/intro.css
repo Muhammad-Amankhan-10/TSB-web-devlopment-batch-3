@@ -1,0 +1,22 @@
+    /* EXTERNAL CSS  */
+
+    /* CLASS KO HAMESHA (.) SE SHOW KIA JATA HA  */
+
+.external{
+      color: olivedrab;
+}
+.para{
+    font-size: 20px;
+    color: chocolate;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.star{
+    font-size: 10px;
+    color: violet;
+}
+
+#main-heading{
+    color: red;
+    font-family: Arial, Helvetica, sans-serif;
+}

@@ -1,0 +1,30 @@
+/* a {
+  color: white;
+  background-color: red;
+  font-weight: bold;
+  text-decoration: none;
+} */
+
+#format {
+  font-family: "Space Grotesk", sans-serif; /* USING GOOGLE FONT */
+  text-decoration: none;
+  font-weight: 500;
+  color: rgb(150, 150, 46);
+}
+
+#format:hover {
+  color: rgb(214, 185, 185);
+  background-color: rgb(73, 47, 73);
+  border-radius: 20px;
+}
+
+#top {
+  font-family: Raleway;
+  font-weight: 200;
+}
+
+#insta {
+  background: linear-gradient(45deg, #f9ce34, #ee2a7b, #6228d7);
+  color: aliceblue;
+  border-radius: 3px;
+}

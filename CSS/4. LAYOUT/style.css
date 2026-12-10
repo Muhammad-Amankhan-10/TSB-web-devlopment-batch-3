@@ -1,0 +1,52 @@
+#image {
+  border: 1px solid black;
+  margin: 20px;
+  height: 200px;
+  width: 300px;
+ text-align: center;
+}
+
+.btn {
+  padding: 14px;                /* element k andar width dene k liye*/
+  background-color: red;
+  color: white;
+  border-radius: 10px;          /* element k edges rounded karne k liye*/
+  border: none;                 /* default border of btn ghayab karne k liye*/
+  border: 5px solid black;
+  cursor: pointer;
+                /* cursor banane k liye*/
+}
+
+
+
+.box1{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(235, 140, 105);
+    border: 1px dashed black;
+
+    position: relative;   /* top , left etc enable hojaty hain  */
+    top: 20px;
+    left: 30px;
+}
+
+/*position absolute*/
+
+.box2{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(235, 140, 105);
+    border: 1px dashed black;
+
+
+    position: relative;
+     top: 30px;
+
+
+}
+
+.child2{
+    position: absolute;
+   
+    
+}
