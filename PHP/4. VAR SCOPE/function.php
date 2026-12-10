@@ -1,4 +1,5 @@
 <?php
+
 // decleration
 function welcome(){
     // jo kam hamne function se karwana ha wo {...} idher karna ha 
@@ -11,8 +12,6 @@ welcome();
 
 
 echo "<br>";
-
-
 
 // FUNCTION WITH PARAMETER 
 
@@ -51,7 +50,7 @@ greet("Ali");  // "Ali"
 
 echo "<br>";
 
-// Pre defined Function
+// Pre-defined Function
 
 $name = "aMaN KhAn";
 
@@ -63,9 +62,22 @@ echo strtoupper($name); // AMAN KHAN
 
 echo "<br>";
 
-echo strtolower($name)  // aman khan
+echo strtolower($name);  // aman khan
+
+echo "<br>";
+echo "<br>";
+echo "<br>";
+echo "<br>";
  
-echo date(d-m-y);
+$fruits = ["banana", "apple","grapes","mango"];
+
+echo count($fruits);
+
+echo "<br>";
+echo "<br>";
+
+echo date("d 👌 M 😒 Y 🙄 D");
+
 
 ?>
 
