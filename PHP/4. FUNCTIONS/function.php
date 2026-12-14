@@ -42,12 +42,29 @@ function greet($name = "guest"){
 }
 
    
-greet();  
+greet();  // "hello, guest..!"
 
 echo "<br>";
 
-greet("Ali");  // "Ali"
+greet("Ali");  // "hello, Ali..!"
 
+echo "<br>";
+echo "<br>";
+echo "<br>";
+
+
+ function Orderpizza($size = "small" , $topping = "cheese" , $quantity = 1){
+     echo "Order is:  $quantity and $size pizza with $topping  ";
+ }
+
+Orderpizza(); // default 
+
+echo "<br>";
+
+Orderpizza("LARGE", "olive" , 7); // apki choice 
+
+echo "<br>";
+echo "<br>";
 echo "<br>";
 
 // Pre-defined Function
