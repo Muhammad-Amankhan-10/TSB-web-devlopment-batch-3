@@ -1,6 +1,6 @@
 <?php
 
-echo $_REQUEST['name'];
+// echo $_REQUEST['name'];
 
 
 
@@ -10,14 +10,16 @@ echo $_REQUEST['name'];
 
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
-    $name =  ($_REQUEST['name']);
-    
+    $name = $_REQUEST['name'];
+
     if (empty($name)) {
 
         echo "Name is empty";
+
     } else {
 
         echo $name;
+        
     }
 }
 
