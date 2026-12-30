@@ -10,7 +10,7 @@ echo "Session Created Successfully";
 
 echo "<br>";
 
-session_start();   // session start karne ka function
+session_start();   // new session start karne ka function
 
 
 $_SESSION["username"] = "Aman";
